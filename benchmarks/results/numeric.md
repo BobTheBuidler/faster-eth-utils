@@ -1,9 +1,9 @@
-#### [faster_eth_utils.numeric](https://github.com/BobTheBuidler/faster-eth-utils/blob/renovate/cchecksum-0.x/faster_eth_utils/numeric.py) - [view benchmarks](https://github.com/BobTheBuidler/faster-eth-utils/blob/renovate/cchecksum-0.x/benchmarks/test_numeric_benchmarks.py)
+#### [faster_eth_utils.numeric](https://github.com/BobTheBuidler/faster-eth-utils/blob/BobTheBuidler-patch-6/faster_eth_utils/numeric.py) - [view benchmarks](https://github.com/BobTheBuidler/faster-eth-utils/blob/BobTheBuidler-patch-6/benchmarks/test_numeric_benchmarks.py)
 
 | Function | Reference Mean | Faster Mean | % Change | Speedup (%) | x Faster | Faster |
 |----------|---------------|-------------|----------|-------------|----------|--------|
-| `clamp[above-upper]` | 4.368278523490178e-05 | 6.145753786681003e-05 | -40.69% | -28.92% | 0.71x | ❌ |
-| `clamp[at-lower]` | 4.374422781839487e-05 | 6.23213549574164e-05 | -42.47% | -29.81% | 0.70x | ❌ |
-| `clamp[at-upper]` | 4.348003688089361e-05 | 6.177307036400283e-05 | -42.07% | -29.61% | 0.70x | ❌ |
-| `clamp[below-lower]` | 3.8672455104378545e-05 | 5.180743178253273e-05 | -33.96% | -25.35% | 0.75x | ❌ |
-| `clamp[within-bounds]` | 4.349490533193113e-05 | 6.173352799093599e-05 | -41.93% | -29.54% | 0.70x | ❌ |
+| `clamp[above-upper]` | 5.8087496721548883e-05 | 6.0536052395988194e-05 | -4.22% | -4.04% | 0.96x | ❌ |
+| `clamp[at-lower]` | 5.390544626058482e-05 | 6.039094371811951e-05 | -12.03% | -10.74% | 0.89x | ❌ |
+| `clamp[at-upper]` | 5.390043210979911e-05 | 5.981604881816561e-05 | -10.98% | -9.89% | 0.90x | ❌ |
+| `clamp[below-lower]` | 5.305853922975554e-05 | 5.19983658095112e-05 | 2.00% | 2.04% | 1.02x | ✅ |
+| `clamp[within-bounds]` | 5.404798008410599e-05 | 6.101886908881716e-05 | -12.90% | -11.42% | 0.89x | ❌ |
