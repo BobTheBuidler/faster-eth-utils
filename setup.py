@@ -15,7 +15,7 @@ else:
         for cmd in ("sdist", "egg_info", "--name", "--version", "--help", "--help-commands")
     )
 
-VERSION: Final = "5.3.29"
+VERSION: Final = "5.3.30"
 DESCRIPTION: Final = "A faster fork of eth-utils: Common utility functions for python code that interacts with Ethereum. Implemented in C."
 
 ext_modules: list[Extension] = []
@@ -57,7 +57,7 @@ if not skip_mypyc:
         strict_dunder_typing=True,
     )
 
-MYPY_REQUIREMENT = "mypy==2.3.1"
+MYPY_REQUIREMENT = "mypy==2.4.0"
 PYTEST_REQUIREMENT = "pytest>=7.0.0"
 
 
@@ -118,7 +118,7 @@ setup(
     },
     include_package_data=True,
     install_requires=[
-        "cchecksum==0.4.5",
+        "cchecksum==0.4.6",
         "eth-hash>=0.3.1",
         "eth-typing==5.2.1",
         "eth-utils==5.3.1",
@@ -126,6 +126,7 @@ setup(
         "toolz>0.8.2;implementation_name=='pypy'",
         "cytoolz>=0.10.1;implementation_name=='cpython'",
         "pydantic>=2.0.0,<3",
+        "safe-pysha3>=1.0.0",
     ],
     python_requires=">=3.10, <4",
     extras_require=extras_require,
@@ -149,6 +150,7 @@ setup(
         "Programming Language :: Python :: 3.12",
         "Programming Language :: Python :: 3.13",
         "Programming Language :: Python :: 3.14",
+        "Programming Language :: Python :: 3.15",
         "Programming Language :: Python :: Implementation :: CPython",
     ],
 )
