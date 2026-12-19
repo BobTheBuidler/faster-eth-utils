@@ -31,7 +31,9 @@ jobs:
           # ----------------------------------------------------
           # manylinux 32-bit
           # ----------------------------------------------------
-          - os: ubuntu-latest
+          # Ubuntu 24.04: on the newer image behind ubuntu-latest, pip cannot
+          # resolve pypi.org inside a 32-bit container.
+          - os: ubuntu-24.04
             build_type: manylinux-x86
             cibw_build: "*manylinux*"
             cibw_archs_linux: i686
@@ -94,7 +96,9 @@ jobs:
           # ----------------------------------------------------
           # musllinux 32-bit
           # ----------------------------------------------------
-          - os: ubuntu-latest
+          # Ubuntu 24.04: on the newer image behind ubuntu-latest, pip cannot
+          # resolve pypi.org inside a 32-bit container.
+          - os: ubuntu-24.04
             build_type: musllinux-x86
             cibw_build: "*musllinux*"
             cibw_archs_linux: i686
