@@ -1,27 +1,27 @@
-#### [faster_eth_utils.applicators](https://github.com/BobTheBuidler/faster-eth-utils/blob/renovate/pytest-benchmark-5.x/faster_eth_utils/applicators.py) - [view benchmarks](https://github.com/BobTheBuidler/faster-eth-utils/blob/renovate/pytest-benchmark-5.x/benchmarks/test_applicators_benchmarks.py)
+#### [faster_eth_utils.applicators](https://github.com/BobTheBuidler/faster-eth-utils/blob/fix/validation-error-non-native-class/faster_eth_utils/applicators.py) - [view benchmarks](https://github.com/BobTheBuidler/faster-eth-utils/blob/fix/validation-error-non-native-class/benchmarks/test_applicators_benchmarks.py)
 
 | Function | Reference Mean | Faster Mean | % Change | Speedup (%) | x Faster | Faster |
 |----------|---------------|-------------|----------|-------------|----------|--------|
-| `apply_formatter_at_index[at-index-0]` | 8.021682279869161e-06 | 9.16285916781202e-06 | -14.23% | -12.45% | 0.88x | ❌ |
-| `apply_formatter_at_index[at-index-1]` | 8.049671644952276e-06 | 9.251594936935364e-06 | -14.93% | -12.99% | 0.87x | ❌ |
-| `apply_formatter_at_index[at-index-2]` | 8.01518267184845e-06 | 9.177779961597157e-06 | -14.50% | -12.67% | 0.87x | ❌ |
-| `apply_formatter_if[condition-false]` | 9.615784785208227e-07 | 1.000835959864353e-06 | -4.08% | -3.92% | 0.96x | ❌ |
-| `apply_formatter_if[condition-true]` | 1.1776335440419653e-06 | 1.4132942040852325e-06 | -20.01% | -16.67% | 0.83x | ❌ |
-| `apply_formatter_to_array[empty]` | 5.038308232652549e-06 | 5.096202265621854e-06 | -1.15% | -1.14% | 0.99x | ❌ |
-| `apply_formatter_to_array[multi-item]` | 6.354403914888562e-06 | 6.612590399162024e-06 | -4.06% | -3.90% | 0.96x | ❌ |
-| `apply_formatter_to_array[single-item]` | 5.490525676305338e-06 | 5.716016633097458e-06 | -4.11% | -3.94% | 0.96x | ❌ |
-| `apply_formatters_to_dict[all-keys-present]` | 1.0824179790108642e-05 | 5.041093219749214e-06 | 53.43% | 114.72% | 2.15x | ✅ |
-| `apply_formatters_to_dict[key-not-present]` | 1.0381288408121457e-05 | 4.599574805650302e-06 | 55.69% | 125.70% | 2.26x | ✅ |
-| `apply_formatters_to_sequence[1-item]` | 8.78306266531528e-06 | 5.911181309720853e-06 | 32.70% | 48.58% | 1.49x | ✅ |
-| `apply_formatters_to_sequence[2-items]` | 9.207853906354055e-06 | 6.237463712087474e-06 | 32.26% | 47.62% | 1.48x | ✅ |
-| `apply_formatters_to_sequence[3-items]` | 9.85694532349381e-06 | 6.798430141494842e-06 | 31.03% | 44.99% | 1.45x | ✅ |
-| `apply_formatters_to_sequence[4-items]` | 1.0195976974664744e-05 | 6.888490711921327e-06 | 32.44% | 48.01% | 1.48x | ✅ |
-| `apply_key_map[empty]` | 1.5004354580388414e-05 | 9.234369062010077e-06 | 38.46% | 62.48% | 1.62x | ✅ |
-| `apply_key_map[single-key]` | 1.7826432227791852e-05 | 1.0917345163399235e-05 | 38.76% | 63.29% | 1.63x | ✅ |
-| `apply_key_map[two-keys]` | 1.984082004978006e-05 | 1.2741123378148198e-05 | 35.78% | 55.72% | 1.56x | ✅ |
-| `apply_key_map[unrelated-key]` | 1.8798262811003593e-05 | 1.1905445941128478e-05 | 36.67% | 57.90% | 1.58x | ✅ |
-| `apply_one_of_formatters[first-matches]` | 1.6903692097929357e-06 | 1.4933081803530262e-06 | 11.66% | 13.20% | 1.13x | ✅ |
-| `apply_one_of_formatters[second-matches]` | 2.147249384310831e-06 | 1.8939539112688934e-06 | 11.80% | 13.37% | 1.13x | ✅ |
-| `combine_argument_formatters[one-formatter]` | 0.000406905585119997 | 0.0014684595489893263 | -260.88% | -72.29% | 0.28x | ❌ |
-| `combine_argument_formatters[three-formatters]` | 0.000597658192634367 | 0.0015729969269169008 | -163.19% | -62.01% | 0.38x | ❌ |
-| `combine_argument_formatters[two-formatters]` | 0.0004937618806881833 | 0.0014655279696047538 | -196.81% | -66.31% | 0.34x | ❌ |
+| `apply_formatter_at_index[at-index-0]` | 6.743921799954843e-06 | 7.804466108961109e-06 | -15.73% | -13.59% | 0.86x | ❌ |
+| `apply_formatter_at_index[at-index-1]` | 6.729096648121413e-06 | 7.72777590533466e-06 | -14.84% | -12.92% | 0.87x | ❌ |
+| `apply_formatter_at_index[at-index-2]` | 6.73606580065042e-06 | 7.674340701148056e-06 | -13.93% | -12.23% | 0.88x | ❌ |
+| `apply_formatter_if[condition-false]` | 7.600947740230923e-07 | 8.213292681638788e-07 | -8.06% | -7.46% | 0.93x | ❌ |
+| `apply_formatter_if[condition-true]` | 9.19861732371874e-07 | 1.2328782472775946e-06 | -34.03% | -25.39% | 0.75x | ❌ |
+| `apply_formatter_to_array[empty]` | 3.747690673018873e-06 | 4.487092953778207e-06 | -19.73% | -16.48% | 0.84x | ❌ |
+| `apply_formatter_to_array[multi-item]` | 4.90405144271439e-06 | 5.7806490045377715e-06 | -17.87% | -15.16% | 0.85x | ❌ |
+| `apply_formatter_to_array[single-item]` | 4.14788247715739e-06 | 4.955769530077281e-06 | -19.48% | -16.30% | 0.84x | ❌ |
+| `apply_formatters_to_dict[all-keys-present]` | 8.855351112482664e-06 | 4.3690169614145735e-06 | 50.66% | 102.69% | 2.03x | ✅ |
+| `apply_formatters_to_dict[key-not-present]` | 8.516137911087817e-06 | 3.928602988082134e-06 | 53.87% | 116.77% | 2.17x | ✅ |
+| `apply_formatters_to_sequence[1-item]` | 7.359863194994818e-06 | 5.0712094731560936e-06 | 31.10% | 45.13% | 1.45x | ✅ |
+| `apply_formatters_to_sequence[2-items]` | 7.946746378744434e-06 | 5.477104227107725e-06 | 31.08% | 45.09% | 1.45x | ✅ |
+| `apply_formatters_to_sequence[3-items]` | 8.467844501976801e-06 | 5.944534735946694e-06 | 29.80% | 42.45% | 1.42x | ✅ |
+| `apply_formatters_to_sequence[4-items]` | 8.925245058567231e-06 | 6.313687797868616e-06 | 29.26% | 41.36% | 1.41x | ✅ |
+| `apply_key_map[empty]` | 1.4178571933111784e-05 | 8.498876215665553e-06 | 40.06% | 66.83% | 1.67x | ✅ |
+| `apply_key_map[single-key]` | 1.6674795510943533e-05 | 9.803647638305014e-06 | 41.21% | 70.09% | 1.70x | ✅ |
+| `apply_key_map[two-keys]` | 1.7796273308764892e-05 | 1.1135284618368254e-05 | 37.43% | 59.82% | 1.60x | ✅ |
+| `apply_key_map[unrelated-key]` | 1.7096553152372797e-05 | 1.0404906731906876e-05 | 39.14% | 64.31% | 1.64x | ✅ |
+| `apply_one_of_formatters[first-matches]` | 1.1899837496494e-06 | 1.2690139904131907e-06 | -6.64% | -6.23% | 0.94x | ❌ |
+| `apply_one_of_formatters[second-matches]` | 1.5756258586608955e-06 | 1.5569258813392954e-06 | 1.19% | 1.20% | 1.01x | ✅ |
+| `combine_argument_formatters[one-formatter]` | 0.00022264443749797636 | 0.0009642040606058799 | -333.07% | -76.91% | 0.23x | ❌ |
+| `combine_argument_formatters[three-formatters]` | 0.0003845511702563989 | 0.0011578504150478932 | -201.09% | -66.79% | 0.33x | ❌ |
+| `combine_argument_formatters[two-formatters]` | 0.0003029743340241621 | 0.0009126023026024167 | -201.21% | -66.80% | 0.33x | ❌ |
