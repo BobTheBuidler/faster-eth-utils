@@ -22,7 +22,9 @@ concurrency:
 jobs:
   tox:
     name: Test (${{ matrix.jobtype }}, 3.${{ matrix.pyminor }}, ${{ matrix.os }}, ${{ matrix.architecture }})
-    runs-on: ${{ matrix.os }}
+    # The 32-bit Linux jobs stay on Ubuntu 24.04: on the newer image behind
+    # ubuntu-latest, pip cannot resolve pypi.org inside the i386 container.
+    runs-on: ${{ (matrix.os == 'ubuntu-latest' && matrix.architecture == 'x86') && 'ubuntu-24.04' || matrix.os }}
     strategy:
       fail-fast: false
       matrix:
@@ -40,7 +42,7 @@ jobs:
       TOXENV: py3${{ matrix.pyminor }}-${{ matrix.jobtype }}
       TOX_RECREATE_FLAG: ${{ github.event_name == 'schedule' && '-r' || '' }}
       IS_UBUNTU_32BIT: ${{ matrix.os == 'ubuntu-latest' && matrix.architecture == 'x86' }}
-    
+
     steps:
       - name: Checkout code
         uses: actions/checkout@v7
@@ -49,17 +51,24 @@ jobs:
           ref: ${{ github.head_ref }}
 
       # Use i386/python Docker for all 32-bit Ubuntu jobs (TODO cache some of this)
+      # (Avoid addnab/docker-run-action: its embedded docker client is too old for GitHub's runner daemon.)
       - name: Run job in 32-bit Ubuntu Docker container
         if: ${{ env.IS_UBUNTU_32BIT == 'true' }}
-        uses: addnab/docker-run-action@v3
-        with:
-          image: i386/python:3.${{ matrix.pyminor }}
-          shell: bash
-          options: -v ${{ github.workspace }}:/workspace -w /workspace
-          run: |
-            python -m pip install --upgrade pip
-            python -m pip install tox
-            python -m tox -e ${{ env.TOXENV }} ${{ env.TOX_RECREATE_FLAG }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          docker run --rm \
+            -e TOXENV="${{ env.TOXENV }}" \
+            -e TOX_RECREATE_FLAG="${{ env.TOX_RECREATE_FLAG }}" \
+            -v "${{ github.workspace }}:/workspace" \
+            -w /workspace \
+            i386/python:3.${{ matrix.pyminor }} \
+            bash -lc '
+              set -e
+              python -m pip install --upgrade pip
+              python -m pip install tox
+              python -m tox -e "$TOXENV" $TOX_RECREATE_FLAG
+            '
         # There are no prebuilt 32-bit freethreaded Python containers at the time of this commit, but
         # we will keep these runners so they will activate on their own whenever such containers exist
         continue-on-error: ${{ matrix.pyminor == '13t' || matrix.pyminor == '14t' }}
@@ -75,7 +84,7 @@ jobs:
             setup.py
             pyproject.toml
             tox.ini
-        
+
       # All other builds (64-bit Linux, 32-bit and 64-bit Windows)
       - name: Set up Python
         if: ${{ matrix.os != 'macos-latest' && env.IS_UBUNTU_32BIT != 'true' }}
@@ -88,7 +97,7 @@ jobs:
             setup.py
             pyproject.toml
             tox.ini
-            
+
       - name: Cache .mypy_cache
         if: ${{ env.IS_UBUNTU_32BIT != 'true' }}
         uses: actions/cache@v6
