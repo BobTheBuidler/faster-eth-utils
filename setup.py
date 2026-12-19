@@ -57,7 +57,7 @@ if not skip_mypyc:
         strict_dunder_typing=True,
     )
 
-MYPY_REQUIREMENT = "mypy==2.4.0"
+MYPY_REQUIREMENT = "mypy==2.5.0"
 PYTEST_REQUIREMENT = "pytest>=7.0.0"
 
 
@@ -126,6 +126,7 @@ setup(
         "toolz>0.8.2;implementation_name=='pypy'",
         "cytoolz>=0.10.1;implementation_name=='cpython'",
         "pydantic>=2.0.0,<3",
+        "safe-pysha3>=1.0.0",
     ],
     python_requires=">=3.10, <4",
     extras_require=extras_require,
