@@ -271,11 +271,6 @@ typedef struct {
 typedef struct {
     PyObject_HEAD
     CPyVTableItem *vtable;
-} faster_eth_utils___exceptions___ValidationErrorObject;
-
-typedef struct {
-    PyObject_HEAD
-    CPyVTableItem *vtable;
     PyObject *m___mypyc_self__;
     PyObject *_f;
     PyObject *_g;
