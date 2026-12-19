@@ -1,7 +1,7 @@
-#### [faster_eth_utils.logging](https://github.com/BobTheBuidler/faster-eth-utils/blob/fix/validation-error-non-native-class/faster_eth_utils/logging.py) - [view benchmarks](https://github.com/BobTheBuidler/faster-eth-utils/blob/fix/validation-error-non-native-class/benchmarks/test_logging_benchmarks.py)
+#### [faster_eth_utils.logging](https://github.com/BobTheBuidler/faster-eth-utils/blob/renovate/cchecksum-0.x/faster_eth_utils/logging.py) - [view benchmarks](https://github.com/BobTheBuidler/faster-eth-utils/blob/renovate/cchecksum-0.x/benchmarks/test_logging_benchmarks.py)
 
 | Function | Reference Mean | Faster Mean | % Change | Speedup (%) | x Faster | Faster |
 |----------|---------------|-------------|----------|-------------|----------|--------|
-| `get_extended_debug_logger` | 0.00016736193944978732 | 0.0001632934383129296 | 2.43% | 2.49% | 1.02x | ✅ |
-| `get_logger` | 2.919518782992931e-05 | 2.6544184707012016e-05 | 9.08% | 9.99% | 1.10x | ✅ |
-| `setup_DEBUG2_logging` | 1.013266190008792e-06 | 9.059605153052193e-07 | 10.59% | 11.84% | 1.12x | ✅ |
+| `get_extended_debug_logger` | 0.00016433265292303427 | 0.00015987882011112361 | 2.71% | 2.79% | 1.03x | ✅ |
+| `get_logger` | 2.8555183271635546e-05 | 2.6025980835729574e-05 | 8.86% | 9.72% | 1.10x | ✅ |
+| `setup_DEBUG2_logging` | 1.0005185089363998e-06 | 8.821405624429901e-07 | 11.83% | 13.42% | 1.13x | ✅ |
