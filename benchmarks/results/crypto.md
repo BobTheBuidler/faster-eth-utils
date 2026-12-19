@@ -1,9 +1,9 @@
-#### [faster_eth_utils.crypto](https://github.com/BobTheBuidler/faster-eth-utils/blob/renovate/cchecksum-0.x/faster_eth_utils/crypto.py) - [view benchmarks](https://github.com/BobTheBuidler/faster-eth-utils/blob/renovate/cchecksum-0.x/benchmarks/test_crypto_benchmarks.py)
+#### [faster_eth_utils.crypto](https://github.com/BobTheBuidler/faster-eth-utils/blob/BobTheBuidler-patch-6/faster_eth_utils/crypto.py) - [view benchmarks](https://github.com/BobTheBuidler/faster-eth-utils/blob/BobTheBuidler-patch-6/benchmarks/test_crypto_benchmarks.py)
 
 | Function | Reference Mean | Faster Mean | % Change | Speedup (%) | x Faster | Faster |
 |----------|---------------|-------------|----------|-------------|----------|--------|
-| `keccak[bool]` | 2.6638531544441422e-05 | 1.4303810802645994e-05 | 46.30% | 86.23% | 1.86x | ✅ |
-| `keccak[bytes]` | 2.890285913848231e-05 | 1.4333316634165722e-05 | 50.41% | 101.65% | 2.02x | ✅ |
-| `keccak[hexstr]` | 3.518742521096565e-05 | 1.6082788793424054e-05 | 54.29% | 118.79% | 2.19x | ✅ |
-| `keccak[int]` | 7.927031730452017e-05 | 1.4759445962516717e-05 | 81.38% | 437.08% | 5.37x | ✅ |
-| `keccak[text]` | 3.0038877048721327e-05 | 1.4797190034961745e-05 | 50.74% | 103.00% | 2.03x | ✅ |
+| `keccak[bool]` | 3.079823291395493e-05 | 1.6488957103723697e-05 | 46.46% | 86.78% | 1.87x | ✅ |
+| `keccak[bytes]` | 3.260568483741874e-05 | 1.6748823546383855e-05 | 48.63% | 94.67% | 1.95x | ✅ |
+| `keccak[hexstr]` | 4.100348655085532e-05 | 1.8560994039725782e-05 | 54.73% | 120.91% | 2.21x | ✅ |
+| `keccak[int]` | 9.343675468508084e-05 | 1.736214167900491e-05 | 81.42% | 438.16% | 5.38x | ✅ |
+| `keccak[text]` | 3.5039495545782185e-05 | 1.7148819466884794e-05 | 51.06% | 104.33% | 2.04x | ✅ |
