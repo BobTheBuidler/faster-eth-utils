@@ -25873,35 +25873,6 @@ CPyL5: ;
     cpy_r_r6 = 2;
     return cpy_r_r6;
 }
-
-PyMemberDef exceptions___ValidationError_members[] = {
-    {"__dict__", T_OBJECT_EX, sizeof(PyBaseExceptionObject), 0, NULL},
-    {0}
-};
-
-static PyGetSetDef exceptions___ValidationError_getseters[] = {
-    {"__dict__", PyObject_GenericGetDict, PyObject_GenericSetDict},
-    {NULL}  /* Sentinel */
-};
-
-static PyMethodDef exceptions___ValidationError_methods[] = {
-    {"__setstate__", (PyCFunction)CPyPickle_SetState, METH_O, NULL},
-    {"__getstate__", (PyCFunction)CPyPickle_GetState, METH_NOARGS, NULL},
-    {NULL}  /* Sentinel */
-};
-
-static PyTypeObject CPyType_exceptions___ValidationError_template_ = {
-    PyVarObject_HEAD_INIT(NULL, 0)
-    .tp_name = "ValidationError",
-    .tp_getset = exceptions___ValidationError_getseters,
-    .tp_methods = exceptions___ValidationError_methods,
-    .tp_members = exceptions___ValidationError_members,
-    .tp_basicsize = sizeof(PyBaseExceptionObject) + 1*sizeof(PyObject *),
-    .tp_flags = Py_TPFLAGS_DEFAULT | Py_TPFLAGS_HEAPTYPE | Py_TPFLAGS_BASETYPE,
-    .tp_doc = PyDoc_STR("ValidationError()\n--\n\n"),
-};
-static PyTypeObject *CPyType_exceptions___ValidationError_template = &CPyType_exceptions___ValidationError_template_;
-
 static PyMethodDef exceptionsmodule_methods[] = {
     {NULL, NULL, 0, NULL}
 };
@@ -26027,26 +25998,69 @@ char CPyDef_exceptions_____top_level__(void) {
     PyObject *cpy_r_r17;
     PyObject *cpy_r_r18;
     PyObject *cpy_r_r19;
-    PyObject *cpy_r_r20;
-    PyObject *cpy_r_r21;
+    void *cpy_r_r20;
+    void *cpy_r_r21;
     PyObject *cpy_r_r22;
     PyObject *cpy_r_r23;
     PyObject *cpy_r_r24;
-    PyObject *cpy_r_r25;
-    int32_t cpy_r_r26;
-    char cpy_r_r27;
+    char cpy_r_r25;
+    PyObject *cpy_r_r26;
+    PyObject *cpy_r_r27;
     PyObject *cpy_r_r28;
     PyObject *cpy_r_r29;
-    int32_t cpy_r_r30;
-    char cpy_r_r31;
-    char cpy_r_r32;
-    char cpy_r_r33;
+    PyObject *cpy_r_r30;
+    PyObject *cpy_r_r31;
+    PyObject *cpy_r_r32;
+    PyObject *cpy_r_r33;
+    PyObject *cpy_r_r34;
+    PyObject *cpy_r_r35;
+    int32_t cpy_r_r36;
+    char cpy_r_r37;
+    char cpy_r_r38;
+    PyObject *cpy_r_r39;
+    PyObject *cpy_r_r40;
+    PyObject *cpy_r_r41;
+    PyObject **cpy_r_r43;
+    PyObject *cpy_r_r44;
+    PyObject *cpy_r_r45;
+    PyObject *cpy_r_r46;
+    PyObject *cpy_r_r47;
+    PyObject *cpy_r_r48;
+    PyObject *cpy_r_r49;
+    PyObject *cpy_r_r50;
+    int32_t cpy_r_r51;
+    char cpy_r_r52;
+    PyObject *cpy_r_r53;
+    PyObject *cpy_r_r54;
+    int32_t cpy_r_r55;
+    char cpy_r_r56;
+    PyObject *cpy_r_r57;
+    PyObject *cpy_r_r58;
+    int32_t cpy_r_r59;
+    char cpy_r_r60;
+    PyObject **cpy_r_r62;
+    PyObject *cpy_r_r63;
+    PyObject *cpy_r_r64;
+    PyObject *cpy_r_r65;
+    PyObject *cpy_r_r66;
+    PyObject *cpy_r_r67;
+    PyObject **cpy_r_r69;
+    PyObject *cpy_r_r70;
+    PyObject *cpy_r_r71;
+    PyObject **cpy_r_r73;
+    PyObject *cpy_r_r74;
+    PyObject *cpy_r_r75;
+    PyObject *cpy_r_r76;
+    int32_t cpy_r_r77;
+    char cpy_r_r78;
+    PyObject *cpy_r_r79;
+    char cpy_r_r80;
     cpy_r_r0 = (void *)&CPyModule_builtins;
     cpy_r_r1 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'builtins' */
     cpy_r_r2 = CPyImport_GetModuleCacheForImport(cpy_r_r0, cpy_r_r1);
     if (unlikely(cpy_r_r2 == NULL)) {
         CPy_AddTraceback("faster_eth_utils/exceptions.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_exceptions___globals);
-        goto CPyL13;
+        goto CPyL32;
     }
     cpy_r_r3 = (PyObject *)&_Py_NoneStruct;
     cpy_r_r4 = cpy_r_r2 != cpy_r_r3;
@@ -26054,7 +26068,7 @@ char CPyDef_exceptions_____top_level__(void) {
     cpy_r_r5 = PyImport_Import(cpy_r_r1);
     if (unlikely(cpy_r_r5 == NULL)) {
         CPy_AddTraceback("faster_eth_utils/exceptions.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_exceptions___globals);
-        goto CPyL13;
+        goto CPyL32;
     }
     CPyImport_ReplaceModuleCacheForImport(cpy_r_r0, cpy_r_r5);
     CPy_DECREF(cpy_r_r5);
@@ -26069,65 +26083,193 @@ CPyL4: ;
     cpy_r_r13 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'faster_eth_utils/exceptions.py' */
     cpy_r_r14 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '<module>' */
     cpy_r_r15 = CPyImport_ImportMany(cpy_r_r11, cpy_r_r8, cpy_r_r12, cpy_r_r13, cpy_r_r14, cpy_r_r10);
-    if (!cpy_r_r15) goto CPyL13;
-    cpy_r_r16 = CPyImport_GetModuleCache(&CPyModule_eth_utils___exceptions);
-    cpy_r_r17 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'ValidationError' */
-    cpy_r_r18 = CPyObject_GetAttr(cpy_r_r16, cpy_r_r17);
-    if (unlikely(cpy_r_r18 == NULL)) {
-        CPy_AddTraceback("faster_eth_utils/exceptions.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_exceptions___globals);
-        goto CPyL13;
-    }
-    cpy_r_r19 = PyTuple_Pack(1, cpy_r_r18);
-    CPy_DECREF(cpy_r_r18);
+    if (!cpy_r_r15) goto CPyL32;
+    cpy_r_r16 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('mypyc_attr',) */
+    cpy_r_r17 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'mypy_extensions' */
+    cpy_r_r18 = CPyStatic_exceptions___globals;
+    cpy_r_r19 = CPyImport_ImportFromMany(cpy_r_r17, cpy_r_r16, cpy_r_r16, cpy_r_r18);
     if (unlikely(cpy_r_r19 == NULL)) {
         CPy_AddTraceback("faster_eth_utils/exceptions.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_exceptions___globals);
-        goto CPyL13;
+        goto CPyL32;
     }
-    cpy_r_r20 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'faster_eth_utils.exceptions' */
-    cpy_r_r21 = (PyObject *)CPyType_exceptions___ValidationError_template;
-    cpy_r_r22 = CPyType_FromTemplate(cpy_r_r21, cpy_r_r19, cpy_r_r20);
+    cpy_r_r20 = (void *)&CPyModule_mypy_extensions;
+    CPyImport_ReplaceModuleCacheForImport(cpy_r_r20, cpy_r_r19);
     CPy_DECREF(cpy_r_r19);
-    if (unlikely(cpy_r_r22 == NULL)) {
+    cpy_r_r21 = (void *)&CPyModule_eth_utils___exceptions;
+    cpy_r_r22 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'eth_utils.exceptions' */
+    cpy_r_r23 = CPyImport_GetModuleCacheForImport(cpy_r_r21, cpy_r_r22);
+    if (unlikely(cpy_r_r23 == NULL)) {
         CPy_AddTraceback("faster_eth_utils/exceptions.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_exceptions___globals);
-        goto CPyL13;
+        goto CPyL32;
     }
-    cpy_r_r23 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__mypyc_attrs__' */
-    cpy_r_r24 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__dict__' */
-    cpy_r_r25 = PyTuple_Pack(1, cpy_r_r24);
-    if (unlikely(cpy_r_r25 == NULL)) {
+    cpy_r_r24 = (PyObject *)&_Py_NoneStruct;
+    cpy_r_r25 = cpy_r_r23 != cpy_r_r24;
+    if (cpy_r_r25) goto CPyL10;
+    cpy_r_r26 = PyImport_Import(cpy_r_r22);
+    if (unlikely(cpy_r_r26 == NULL)) {
         CPy_AddTraceback("faster_eth_utils/exceptions.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_exceptions___globals);
-        goto CPyL14;
+        goto CPyL32;
     }
-    cpy_r_r26 = PyObject_SetAttr(cpy_r_r22, cpy_r_r23, cpy_r_r25);
-    CPy_DECREF(cpy_r_r25);
-    cpy_r_r27 = cpy_r_r26 >= 0;
-    if (unlikely(!cpy_r_r27)) {
+    CPyImport_ReplaceModuleCacheForImport(cpy_r_r21, cpy_r_r26);
+    CPy_DECREF(cpy_r_r26);
+CPyL10: ;
+    cpy_r_r27 = PyImport_GetModuleDict();
+    cpy_r_r28 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'eth_utils.exceptions' */
+    cpy_r_r29 = CPyDict_GetItem(cpy_r_r27, cpy_r_r28);
+    if (unlikely(cpy_r_r29 == NULL)) {
         CPy_AddTraceback("faster_eth_utils/exceptions.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_exceptions___globals);
-        goto CPyL14;
+        goto CPyL32;
     }
-    CPyType_exceptions___ValidationError = (PyTypeObject *)cpy_r_r22;
+    cpy_r_r30 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'ValidationError' */
+    cpy_r_r31 = CPyObject_GetAttr(cpy_r_r29, cpy_r_r30);
+    CPy_DECREF(cpy_r_r29);
+    if (unlikely(cpy_r_r31 == NULL)) {
+        CPy_AddTraceback("faster_eth_utils/exceptions.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_exceptions___globals);
+        goto CPyL32;
+    }
+    cpy_r_r32 = PyTuple_Pack(1, cpy_r_r31);
+    CPy_DECREF(cpy_r_r31);
+    if (unlikely(cpy_r_r32 == NULL)) {
+        CPy_AddTraceback("faster_eth_utils/exceptions.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_exceptions___globals);
+        goto CPyL32;
+    }
+    cpy_r_r33 = (PyObject *)&PyType_Type;
+    cpy_r_r34 = CPy_CalculateMetaclass(cpy_r_r33, cpy_r_r32);
+    if (unlikely(cpy_r_r34 == NULL)) {
+        CPy_AddTraceback("faster_eth_utils/exceptions.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_exceptions___globals);
+        goto CPyL33;
+    }
+    cpy_r_r35 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__prepare__' */
+    cpy_r_r36 = PyObject_HasAttrWithError(cpy_r_r34, cpy_r_r35);
+    cpy_r_r37 = cpy_r_r36 >= 0;
+    if (unlikely(!cpy_r_r37)) {
+        CPy_AddTraceback("faster_eth_utils/exceptions.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_exceptions___globals);
+        goto CPyL33;
+    }
+    cpy_r_r38 = cpy_r_r36;
+    if (!cpy_r_r38) goto CPyL20;
+    cpy_r_r39 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'ValidationError' */
+    cpy_r_r40 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__prepare__' */
+    cpy_r_r41 = CPyObject_GetAttr(cpy_r_r34, cpy_r_r40);
+    if (unlikely(cpy_r_r41 == NULL)) {
+        CPy_AddTraceback("faster_eth_utils/exceptions.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_exceptions___globals);
+        goto CPyL33;
+    }
+    PyObject *cpy_r_r42[2] = {cpy_r_r39, cpy_r_r32};
+    cpy_r_r43 = (PyObject **)&cpy_r_r42;
+    cpy_r_r44 = PyObject_Vectorcall(cpy_r_r41, cpy_r_r43, 2, 0);
+    CPy_DECREF(cpy_r_r41);
+    if (unlikely(cpy_r_r44 == NULL)) {
+        CPy_AddTraceback("faster_eth_utils/exceptions.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_exceptions___globals);
+        goto CPyL33;
+    }
+    if (likely(PyDict_Check(cpy_r_r44)))
+        cpy_r_r45 = cpy_r_r44;
+    else {
+        CPy_TypeErrorTraceback("faster_eth_utils/exceptions.py", "<module>", 17, CPyStatic_exceptions___globals, "dict", cpy_r_r44);
+        goto CPyL33;
+    }
+    cpy_r_r46 = cpy_r_r45;
+    goto CPyL22;
+CPyL20: ;
+    cpy_r_r47 = PyDict_New();
+    if (unlikely(cpy_r_r47 == NULL)) {
+        CPy_AddTraceback("faster_eth_utils/exceptions.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_exceptions___globals);
+        goto CPyL33;
+    }
+    cpy_r_r46 = cpy_r_r47;
+CPyL22: ;
+    cpy_r_r48 = PyDict_New();
+    if (unlikely(cpy_r_r48 == NULL)) {
+        CPy_AddTraceback("faster_eth_utils/exceptions.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_exceptions___globals);
+        goto CPyL34;
+    }
+    cpy_r_r49 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'ValidationError' */
+    cpy_r_r50 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__annotations__' */
+    cpy_r_r51 = CPyDict_SetItem(cpy_r_r46, cpy_r_r50, cpy_r_r48);
+    CPy_DECREF(cpy_r_r48);
+    cpy_r_r52 = cpy_r_r51 >= 0;
+    if (unlikely(!cpy_r_r52)) {
+        CPy_AddTraceback("faster_eth_utils/exceptions.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_exceptions___globals);
+        goto CPyL34;
+    }
+    cpy_r_r53 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'mypyc filler docstring' */
+    cpy_r_r54 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__doc__' */
+    cpy_r_r55 = CPyDict_SetItem(cpy_r_r46, cpy_r_r54, cpy_r_r53);
+    cpy_r_r56 = cpy_r_r55 >= 0;
+    if (unlikely(!cpy_r_r56)) {
+        CPy_AddTraceback("faster_eth_utils/exceptions.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_exceptions___globals);
+        goto CPyL34;
+    }
+    cpy_r_r57 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'faster_eth_utils.exceptions' */
+    cpy_r_r58 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__module__' */
+    cpy_r_r59 = CPyDict_SetItem(cpy_r_r46, cpy_r_r58, cpy_r_r57);
+    cpy_r_r60 = cpy_r_r59 >= 0;
+    if (unlikely(!cpy_r_r60)) {
+        CPy_AddTraceback("faster_eth_utils/exceptions.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_exceptions___globals);
+        goto CPyL34;
+    }
+    PyObject *cpy_r_r61[3] = {cpy_r_r49, cpy_r_r32, cpy_r_r46};
+    cpy_r_r62 = (PyObject **)&cpy_r_r61;
+    cpy_r_r63 = PyObject_Vectorcall(cpy_r_r34, cpy_r_r62, 3, 0);
+    if (unlikely(cpy_r_r63 == NULL)) {
+        CPy_AddTraceback("faster_eth_utils/exceptions.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_exceptions___globals);
+        goto CPyL34;
+    }
+    CPy_DECREF(cpy_r_r46);
+    CPy_DECREF(cpy_r_r32);
+    cpy_r_r64 = CPyStatic_exceptions___globals;
+    cpy_r_r65 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'mypyc_attr' */
+    cpy_r_r66 = CPyDict_GetItem(cpy_r_r64, cpy_r_r65);
+    if (unlikely(cpy_r_r66 == NULL)) {
+        CPy_AddTraceback("faster_eth_utils/exceptions.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_exceptions___globals);
+        goto CPyL35;
+    }
+    cpy_r_r67 = 0 ? Py_True : Py_False;
+    PyObject *cpy_r_r68[1] = {cpy_r_r67};
+    cpy_r_r69 = (PyObject **)&cpy_r_r68;
+    cpy_r_r70 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('native_class',) */
+    cpy_r_r71 = PyObject_Vectorcall(cpy_r_r66, cpy_r_r69, 0, cpy_r_r70);
+    CPy_DECREF(cpy_r_r66);
+    if (unlikely(cpy_r_r71 == NULL)) {
+        CPy_AddTraceback("faster_eth_utils/exceptions.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_exceptions___globals);
+        goto CPyL35;
+    }
+    PyObject *cpy_r_r72[1] = {cpy_r_r63};
+    cpy_r_r73 = (PyObject **)&cpy_r_r72;
+    cpy_r_r74 = PyObject_Vectorcall(cpy_r_r71, cpy_r_r73, 1, 0);
+    CPy_DECREF(cpy_r_r71);
+    if (unlikely(cpy_r_r74 == NULL)) {
+        CPy_AddTraceback("faster_eth_utils/exceptions.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_exceptions___globals);
+        goto CPyL35;
+    }
+    CPy_DECREF(cpy_r_r63);
+    CPyType_exceptions___ValidationError = (PyTypeObject *)cpy_r_r74;
     CPy_INCREF(CPyType_exceptions___ValidationError);
-    cpy_r_r28 = CPyStatic_exceptions___globals;
-    cpy_r_r29 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'ValidationError' */
-    cpy_r_r30 = PyDict_SetItem(cpy_r_r28, cpy_r_r29, cpy_r_r22);
-    cpy_r_r31 = cpy_r_r30 >= 0;
-    if (unlikely(!cpy_r_r31)) {
+    cpy_r_r75 = CPyStatic_exceptions___globals;
+    cpy_r_r76 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'ValidationError' */
+    cpy_r_r77 = PyDict_SetItem(cpy_r_r75, cpy_r_r76, cpy_r_r74);
+    CPy_DECREF(cpy_r_r74);
+    cpy_r_r78 = cpy_r_r77 >= 0;
+    if (unlikely(!cpy_r_r78)) {
         CPy_AddTraceback("faster_eth_utils/exceptions.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_exceptions___globals);
-        goto CPyL14;
+        goto CPyL32;
     }
-    cpy_r_r32 = CPy_InitSubclass(cpy_r_r22);
-    CPy_DECREF(cpy_r_r22);
-    if (unlikely(!cpy_r_r32)) {
-        CPy_AddTraceback("faster_eth_utils/exceptions.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_exceptions___globals);
-        goto CPyL13;
-    }
+    cpy_r_r79 = (PyObject *)CPyType_exceptions___ValidationError;
     return 1;
-CPyL13: ;
-    cpy_r_r33 = 2;
-    return cpy_r_r33;
-CPyL14: ;
-    CPy_DecRef(cpy_r_r22);
-    goto CPyL13;
+CPyL32: ;
+    cpy_r_r80 = 2;
+    return cpy_r_r80;
+CPyL33: ;
+    CPy_DecRef(cpy_r_r32);
+    goto CPyL32;
+CPyL34: ;
+    CPy_DecRef(cpy_r_r32);
+    CPy_DecRef(cpy_r_r46);
+    goto CPyL32;
+CPyL35: ;
+    CPy_DecRef(cpy_r_r63);
+    goto CPyL32;
 }
 
 static int
@@ -49172,6 +49314,7 @@ int CPyGlobalsInit(void)
     CPyModule_faster_eth_utils___exceptions = (CPyModuleCache)Py_None;
     CPyModule_builtins = (CPyModuleCache)Py_None;
     CPyModule_eth_utils___exceptions = (CPyModuleCache)Py_None;
+    CPyModule_mypy_extensions = (CPyModuleCache)Py_None;
     CPyModule_faster_eth_utils___functional = (CPyModuleCache)Py_None;
     CPyModule_builtins = (CPyModuleCache)Py_None;
     CPyModule_collections = (CPyModuleCache)Py_None;
@@ -49314,12 +49457,13 @@ const char * const CPyLit_Str[] = {
     "\005\006object\005bound\006method\vcombomethod\033_return_arg_type_deco_cache",
     "\003\rBaseException\aExcType\026ReplaceExceptionsCache",
     "\004\036_replace_exceptions_deco_cache\003big\nfrom_bytes\024eth_utils.exceptions",
-    "\003\teth_utils\036faster_eth_utils/exceptions.py\017ValidationError",
-    "\003\033faster_eth_utils.exceptions\005inner\vcollections",
-    "\a\036faster_eth_utils/functional.py\004Dict\004List\003Set\005Tuple\b_compose\004TGIn",
-    "\t\005TGOut\005TFOut\003TCb\004TVal\004TKey\vOrderedDict\017to_ordered_dict\bto_tuple\006sorted",
-    "\005\vsort_return\rfrom_iterable\016flatten_return\breversed\017reversed_return",
-    "\001 Value must be an instance of str",
+    "\004\teth_utils\036faster_eth_utils/exceptions.py\nmypyc_attr\017mypy_extensions",
+    "\004\017ValidationError\v__prepare__\017__annotations__\026mypyc filler docstring",
+    "\005\a__doc__\033faster_eth_utils.exceptions\n__module__\fnative_class\005inner",
+    "\006\vcollections\036faster_eth_utils/functional.py\004Dict\004List\003Set\005Tuple",
+    "\t\b_compose\004TGIn\005TGOut\005TFOut\003TCb\004TVal\004TKey\vOrderedDict\017to_ordered_dict",
+    "\006\bto_tuple\006sorted\vsort_return\rfrom_iterable\016flatten_return\breversed",
+    "\002\017reversed_return Value must be an instance of str",
     "\003+Value must be an instance of str or unicode\0020x\0020X",
     "\002+is_hex requires text typed arguments. Got: \bbinascii",
     "\002\037faster_eth_utils/hexadecimal.py\024(0[xX])\?[0-9a-fA-F]*",
@@ -49336,8 +49480,7 @@ const char * const CPyLit_Str[] = {
     "\005\031network_short_names_by_id\tdataclass\vdataclasses\004json\002os",
     "\005\033faster_eth_utils/network.py\004Path\apathlib\amodules\020faster_eth_utils",
     "\004\006parent\027FASTER_ETH_UTILS_FOLDER\030faster_eth_utils.network\aNetwork",
-    "\005\017__annotations__\026mypyc filler docstring\a__doc__\n__module__\bnetworks",
-    "\005\003ABC\016abstractmethod\003abc\anumbers\033faster_eth_utils/numeric.py",
+    "\006\bnetworks\003ABC\016abstractmethod\003abc\anumbers\033faster_eth_utils/numeric.py",
     "\006\030faster_eth_utils.numeric\nComparable\004Real\vTComparable\006TValue\acytoolz",
     "\006\031faster_eth_utils/toolz.py\002cy\naccumulate\005assoc\bassoc_in\004comp",
     "\t\ncomplement\006concat\aconcatv\004cons\005count\acountby\acurried\tdicttoolz\004diff",
@@ -49368,25 +49511,25 @@ const char * const CPyLit_Int[] = {
 const double CPyLit_Float[] = {0};
 const double CPyLit_Complex[] = {0};
 const int CPyLit_Tuple[] = {
-    96, 2, 11, 37, 3, 8, 8, 8, 3, 57, 57, 57, 3, 58, 58, 58, 3, 525,
-    526, 527, 3, 61, 10, 62, 7, 64, 65, 66, 67, 68, 69, 70, 9, 72, 73, 74,
-    75, 76, 77, 78, 79, 80, 1, 82, 1, 88, 1, 90, 1, 527, 3, 64, 65, 114,
-    3, 115, 115, 115, 1, 537, 5, 116, 117, 118, 119, 120, 2, 122, 107, 2,
+    98, 2, 11, 37, 3, 8, 8, 8, 3, 57, 57, 57, 3, 58, 58, 58, 3, 529,
+    530, 531, 3, 61, 10, 62, 7, 64, 65, 66, 67, 68, 69, 70, 9, 72, 73, 74,
+    75, 76, 77, 78, 79, 80, 1, 82, 1, 88, 1, 90, 1, 531, 3, 64, 65, 114,
+    3, 115, 115, 115, 1, 541, 5, 116, 117, 118, 119, 120, 2, 122, 107, 2,
     124, 125, 2, 126, 127, 1, 140, 1, 151, 4, 157, 158, 10, 62, 6, 159,
-    64, 114, 68, 69, 70, 3, 160, 160, 160, 1, 547, 1, 163, 1, 149, 2, 166,
+    64, 114, 68, 69, 70, 3, 160, 160, 160, 1, 551, 1, 163, 1, 149, 2, 166,
     167, 1, 187, 1, 189, 2, 68, 190, 1, 157, 2, 120, 191, 2, 193, 194, 5,
     195, 124, 196, 197, 125, 1, 198, 1, 200, 1, 120, 1, 202, 2, 209, 210,
-    1, 209, 3, 217, 217, 217, 1, 565, 1, 204, 3, 65, 190, 219, 2, 220,
+    1, 209, 3, 217, 217, 217, 1, 569, 1, 204, 3, 65, 190, 219, 2, 220,
     198, 1, 214, 1, 254, 3, 259, 259, 259, 3, 261, 261, 261, 3, 262, 262,
-    262, 3, 572, 573, 574, 3, 270, 270, 270, 1, 576, 6, 64, 272, 65, 66,
-    68, 219, 1, 273, 1, 277, 3, 287, 288, 288, 1, 581, 3, 293, 293, 293,
-    3, 583, 576, 526, 3, 157, 61, 10, 6, 295, 296, 297, 298, 68, 190, 1,
-    166, 1, 299, 3, 320, 320, 320, 2, 589, 527, 1, 526, 2, 61, 343, 2, 64,
-    65, 1, 331, 2, 345, 346, 2, 223, 347, 1, 367, 1, 64, 1, 379, 1, 390,
-    3, 392, 392, 392, 3, 393, 393, 393, 3, 601, 602, 574, 1, 395, 1, 65,
-    1, 383, 1, 290, 2, 408, 409, 3, 411, 411, 411, 2, 565, 609, 3, 64, 68,
-    190, 3, 418, 418, 418, 1, 612, 3, 348, 348, 348, 1, 614, 3, 63, 293,
-    293, 2, 616, 609, 3, 64, 65, 67, 1, 114
+    262, 3, 576, 577, 578, 3, 270, 270, 270, 1, 580, 6, 64, 272, 65, 66,
+    68, 219, 1, 273, 1, 277, 3, 287, 288, 288, 1, 585, 1, 290, 1, 299, 3,
+    301, 301, 301, 3, 589, 580, 530, 3, 157, 61, 10, 6, 303, 304, 305,
+    306, 68, 190, 1, 166, 1, 307, 3, 328, 328, 328, 2, 595, 531, 1, 530,
+    2, 61, 351, 2, 64, 65, 1, 339, 2, 353, 354, 2, 223, 355, 1, 375, 1,
+    64, 1, 387, 1, 398, 3, 400, 400, 400, 3, 401, 401, 401, 3, 607, 608,
+    578, 1, 403, 1, 65, 1, 391, 1, 292, 2, 412, 413, 3, 415, 415, 415, 2,
+    569, 615, 3, 64, 68, 190, 3, 422, 422, 422, 1, 618, 3, 356, 356, 356,
+    1, 620, 3, 63, 301, 301, 2, 622, 615, 3, 64, 65, 67, 1, 114
 };
 const int CPyLit_FrozenSet[] = {1, 2, 24, 25};
 CPyModule *CPyModule_faster_eth_utils___abi__internal = NULL;
@@ -49486,6 +49629,7 @@ CPyImportState CPyImportState_faster_eth_utils___exceptions = {0};
 CPyModuleCache CPyModule_faster_eth_utils___exceptions;
 PyObject *CPyStatic_exceptions___globals;
 CPyModuleCache CPyModule_eth_utils___exceptions;
+CPyModuleCache CPyModule_mypy_extensions;
 int CPyExec_faster_eth_utils___exceptions(PyObject *module);
 PyObject *CPyInit_faster_eth_utils___exceptions(void);
 PyObject *CPyInitOnly_faster_eth_utils___exceptions(void);

@@ -1,9 +1,9 @@
-#### [faster_eth_utils.numeric](https://github.com/BobTheBuidler/faster-eth-utils/blob/renovate/pytest-benchmark-5.x/faster_eth_utils/numeric.py) - [view benchmarks](https://github.com/BobTheBuidler/faster-eth-utils/blob/renovate/pytest-benchmark-5.x/benchmarks/test_numeric_benchmarks.py)
+#### [faster_eth_utils.numeric](https://github.com/BobTheBuidler/faster-eth-utils/blob/fix/validation-error-non-native-class/faster_eth_utils/numeric.py) - [view benchmarks](https://github.com/BobTheBuidler/faster-eth-utils/blob/fix/validation-error-non-native-class/benchmarks/test_numeric_benchmarks.py)
 
 | Function | Reference Mean | Faster Mean | % Change | Speedup (%) | x Faster | Faster |
 |----------|---------------|-------------|----------|-------------|----------|--------|
-| `clamp[above-upper]` | 6.852151742585988e-05 | 7.052667077358546e-05 | -2.93% | -2.84% | 0.97x | ❌ |
-| `clamp[at-lower]` | 6.907464189537925e-05 | 6.844324180815246e-05 | 0.91% | 0.92% | 1.01x | ✅ |
-| `clamp[at-upper]` | 6.79022692649078e-05 | 6.926093273705527e-05 | -2.00% | -1.96% | 0.98x | ❌ |
-| `clamp[below-lower]` | 6.122517993520246e-05 | 6.13773032261586e-05 | -0.25% | -0.25% | 1.00x | ❌ |
-| `clamp[within-bounds]` | 6.963870074898366e-05 | 7.069711673952837e-05 | -1.52% | -1.50% | 0.99x | ❌ |
+| `clamp[above-upper]` | 4.47311339454127e-05 | 6.335976599109408e-05 | -41.65% | -29.40% | 0.71x | ❌ |
+| `clamp[at-lower]` | 4.469592895416668e-05 | 6.405987906092585e-05 | -43.32% | -30.23% | 0.70x | ❌ |
+| `clamp[at-upper]` | 4.483299905174847e-05 | 6.365134301256341e-05 | -41.97% | -29.56% | 0.70x | ❌ |
+| `clamp[below-lower]` | 4.0110755311171586e-05 | 5.336746494331889e-05 | -33.05% | -24.84% | 0.75x | ❌ |
+| `clamp[within-bounds]` | 4.474887217068556e-05 | 6.381009227717196e-05 | -42.60% | -29.87% | 0.70x | ❌ |

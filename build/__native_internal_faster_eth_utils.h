@@ -7,7 +7,7 @@
 int CPyGlobalsInit(void);
 
 extern CPyModuleLockAPI *CPyModuleLockAPI_faster_eth_utils;
-extern PyObject *CPyStatics[621];
+extern PyObject *CPyStatics[627];
 extern const char * const CPyLit_Str[];
 extern const char * const CPyLit_Bytes[];
 extern const char * const CPyLit_Int[];
@@ -112,6 +112,7 @@ extern CPyImportState CPyImportState_faster_eth_utils___exceptions;
 extern CPyModuleCache CPyModule_faster_eth_utils___exceptions;
 extern PyObject *CPyStatic_exceptions___globals;
 extern CPyModuleCache CPyModule_eth_utils___exceptions;
+extern CPyModuleCache CPyModule_mypy_extensions;
 extern int CPyExec_faster_eth_utils___exceptions(PyObject *module);
 extern PyObject *CPyInit_faster_eth_utils___exceptions(void);
 extern PyObject *CPyInitOnly_faster_eth_utils___exceptions(void);
