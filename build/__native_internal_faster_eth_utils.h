@@ -7,7 +7,7 @@
 int CPyGlobalsInit(void);
 
 extern CPyModuleLockAPI *CPyModuleLockAPI_faster_eth_utils;
-extern PyObject *CPyStatics[626];
+extern PyObject *CPyStatics[621];
 extern const char * const CPyLit_Str[];
 extern const char * const CPyLit_Bytes[];
 extern const char * const CPyLit_Int[];
